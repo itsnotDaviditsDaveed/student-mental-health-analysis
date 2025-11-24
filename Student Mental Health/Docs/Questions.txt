@@ -1,0 +1,59 @@
+1. The unqie values are.... male and female.
+
+2. There are 101 students (101 entries and 11 columns)
+
+3. 35 students have depression.
+
+4. The average age is 21 years old.
+
+5. Only 6 students sought treament, but 95 did not
+
+6. 24 women have anxiety.
+
+7. 26 men have had panick attacks but all of them sought treament.
+
+8. For the 35 students that have depression, the top/average CGPA is 3.00 - 3.49.
+    For the 66 students that do NOT depression, the top/average CGPA is 3.50 - 4.00
+
+9. Only one student is married and in their final study year.
+
+10. 58 students under the age of 21 have any one of these mental health conditions.
+
+
+
+Grouping and aggregation
+
+11. What’s the average CGPA for each course?
+    * The average CGPA  is 2.50 - 2.99 for these courses: Human Resources, ALA, Engineering, BIT
+
+    * The average CGPA is 3.00 - 3.49 for these courses: Islamic Education, BIT, 
+        Accounting, Biomedical science, KOE, Radiography
+        Mathemathics
+        Pendidikan Islam, BCS
+        Usuluddin, Law, BENL, Islamic education, ENM, Fiqh fatwa, Business Administration,
+        Human Sciences, IT, BIT, Engineering, Kop, MHSC
+
+    * The average CGPA is 3.50 - 4.00 for these courses: 
+    KENMS, Marine science, engin, KOE, BCS, Islamic Education
+    Pendidikan Islam, KIRKHS, Engine, DIPLOMA TESL, Psychology, Laws
+    Econs, BIT, Communication, TAASL, Irkhs, Malcom, Banking Studies
+    Nursing, Engineering, CTS. Diploma Nursing.
+
+12. What’s the percentage of students with anxiety in each year?
+        In Year 1, only 2 students had anxiety, while 41 students did not have anxiety in the first year.
+        In Year 2, 26 students did not have anxiety
+        In Year 3, 19 students had anxiety, while only 5 did NOT have anxiety in the third year.
+        In Year 4, 8 students did not have anxiety. 
+
+
+
+
+13. By “Gender,” what’s the rate of seeking treatment among those who have depression?
+
+    1. 101 people sought treatment
+    2. yeah im not answering ts question (bro, ts does NOT mean THIS)
+
+
+
+14. Which course has the highest number of students with panic attacks?
+    * Psychology has the highest number of student with panic attacks.
