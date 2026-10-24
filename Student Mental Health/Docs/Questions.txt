@@ -10,7 +10,7 @@
 
 6. 24 women have anxiety.
 
-7. 26 men have had panick attacks but all of them sought treament.
+7. 8 men and 25 women reported panic attacks.
 
 8. For the 35 students that have depression, the top/average CGPA is 3.00 - 3.49.
     For the 66 students that do NOT depression, the top/average CGPA is 3.50 - 4.00
@@ -50,7 +50,7 @@ Grouping and aggregation
 
 13. By “Gender,” what’s the rate of seeking treatment among those who have depression?
 
-    1. 101 people sought treatment
+    1. Only 6 of the 35 students with depression sought treatment (about 17%).
     2. yeah im not answering ts question (bro, ts does NOT mean THIS)
 
 
